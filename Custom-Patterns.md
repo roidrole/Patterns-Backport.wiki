@@ -19,7 +19,7 @@ You can tweak these values as the following :
 
 To make the mod generate a recipe, you need to add one of those two fields : 
 - item : the item used for the shapeless paper + item recipe, in the format : modid:name:meta. Note that meta is **required** and is 0 for most items
-- shap : the shape of a dye crafting recipe, in left-right, top-down order. "#" represents dyes and " " represent empty spaces. Paper is added anywhere
+- shap : the shape of a dye crafting recipe, in left-right, top-down order. "#" represents dyes and " " represent empty spaces. Paper is added anywhere. Only works if ```shapes_pattern=true``` in general
 
 5. (Optional) Set a custom item model in ```assets/patternbanners/models/item/pattern/[name].json```. You can copy what I did [here](https://github.com/roidrole/Patterns-Backport/tree/master/src/main/resources/assets/patternbanners/models/item/pattern)
 5. (Optional) Set a custom localisation for key ```patternbanners.pattern.[name].name``` (names in snake_case will be translated to item case if not specified). Examples [here](https://github.com/roidrole/Patterns-Backport/blob/master/src/main/resources/assets/patternbanners/lang/en_us.lang)
