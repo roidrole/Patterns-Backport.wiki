@@ -10,3 +10,6 @@ Assuming you followed the canvas linked above, you should add the texture in ass
 3. Add custom name
 
 Localization key is patternbanners.pattern.[pattern_name].name. Fallback capitalizes the name and uses it as localized name
+
+
+Note : the name used by the mod is the one in the mapping category in the config
