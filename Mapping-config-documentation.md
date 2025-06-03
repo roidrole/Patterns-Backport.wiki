@@ -15,7 +15,7 @@ The int at the front should be unique and, if not using ```uses```, equal to the
 Here is the list of parameters : 
 - hash : the hash of the pattern. It is put in the NBT of items to know which pattern texture to apply
 - meta : the metadata/damage value of the item associated to the pattern
-- name : the name of the pattern. Is used for localization (```item.banner.[name].[color]```), texture (```assets/minecraft/textures/entity/[banner|shield]/name.png```, and pattern item model (```assets/patternbanners/models/item/pattern/[name].json```)
+- name : the name of the pattern. Is used for localization (```item.banner.[name].[color]```), texture (```assets/minecraft/textures/entity/[banner|shield]/name.png```, and pattern item model (```assets/patternbanners/models/item/pattern/[name].json```). This parameter is not needed on dedicated servers
 
 You also need to add one of the following if you want the pattern to be usable : 
 - shap : the shape of the craft in left-right, top-down order, prefixed and suffixed by ```.```. Should contain 9 characters. ``` ``` represent empty spaces, ```#``` represent dyes. Example : ```.# ## #   .```
