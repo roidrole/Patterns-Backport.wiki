@@ -20,4 +20,4 @@ Here is the list of parameters :
 You also need to add one of the following if you want the pattern to be usable : 
 - shap : the shape of the craft in left-right, top-down order, prefixed and suffixed by ```.```. Should contain 9 characters. ``` ``` represent empty spaces, ```#``` represent dyes. Example : ```.# ## #   .```
 - item : the item used to **craft** the pattern item, in ```modid:name:damage``` format. Note that ```:damage``` is optional, and will default to 0
-- uses : the item used to **apply** the pattern, in ```modid:name``` format. If this option is present, no default pattern item will be generated. The damage value of this item is determined by the meta parameter described above
+- uses : the item used to **apply** the pattern, in ```modid:name:damage``` format. If this option is present, no default pattern item will be generated. This makes the ```meta``` parameter unused
